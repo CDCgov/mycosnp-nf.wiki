@@ -9,7 +9,7 @@
 ------------------------------------------------------
 Typical pipeline command:
 
-  nextflow run main.nf --input samplesheet.csv -profile singularity
+  nextflow run CDCgov/mycosnp-nf -profile singularity,test
 ```
 
 
