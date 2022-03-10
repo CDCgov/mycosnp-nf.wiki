@@ -19,32 +19,38 @@ Typical pipeline command:
 Input/output options
   --input                      [string]  Path to comma-separated file containing information about the samples in the experiment.
   --outdir                     [string]  Path to the output directory where the results will be saved. [default: ./results]
-  --email                      [string]  Email address for completion summary.
-  --multiqc_title              [string]  MultiQC report title. Printed as page header, used for filename if not otherwise specified.
+  --publish_dir_mode           [string]  Method used to save pipeline results to output directory. [default: copy]
 
 Reference genome options
-  --genome                     [string]  Name of iGenomes reference.
-  --fasta                      [string]  Path to FASTA genome file.
+  --fasta                      [string]  Path to FASTA formatted reference genome file.
 
-Other parameters
-  --save_reference             [string]  null [default: true]
-  --save_alignment             [string]  null [default: true]
-  --sample_ploidy              [integer] null [default: 1]
-  --coverage                   [integer] null [default: 70]
-  --rate                       [string]  null [default: ]
-  --gvcfs_filter               [string]  null [default: QD < 2.0 || FS > 60.0 || MQ < 40.0 || DP < 10]
-  --vcftools_filter            [string]  null [default: --min_GQ "50" --keep_GQ_0_refs --min_percent_alt_in_AD "0.8" --min_total_DP "10" --keep_all_ref]
-  --max_amb_samples            [integer] null [default: 10000000]
-  --max_perc_amb_samples       [integer] null [default: 10]
-  --publish_dir_mode           [string]  null [default: symlink]
-  --rapidnj                    [string]  null [default: true]
-  --fasttree                   [string]  null [default: true]
-  --iqtree                     [string]  null [default: true]
-  --raxmlng                    [string]  null [default: true]
-  --save_debug                 [string]  null [default: false]
-  --mask                       [string]  null [default: true]
-  --tmpdir                     [string]  null [default: /tmp]
-  --skip_samples               [string]  null [default: ]
-  --skip_samples_file          [string]  null
-  --skip_vcf                   [string]  null [default: false]
+MycoSNP Run/Save/Skip Options
+  --save_reference             [boolean] Saves the reference genome/index files to the results folder [default: true]
+  --save_alignment             [boolean] Saves the reference alignment BAM files to the samples results folder [default: true]
+  --rapidnj                    [boolean] Build a tree using the RapidNJ neighbour-joining algorithm [default: true]
+  --fasttree                   [boolean] Build a tree using the FastTree approximate ML algorithm [default: true]
+  --iqtree                     [boolean] Build a tree using the IQ-TREE ML algorithm
+  --raxmlng                    [boolean] Build a tree using the RAxML-NG ML algorithm
+  --save_debug                 [boolean] Save intermediate files for debugging
+  --skip_samples               [string]  a comma separated list of IDs to skip for variant calling and analysis
+  --skip_samples_file          [string]  a file with new-line separated list of IDs to skip for variant calling and analysis
+  --skip_vcf                   [boolean] Skip variant calling and analysis (run reference prep and mapping)
+
+MycoSNP Run Params
+  --sample_ploidy              [integer] Ploidy of sample (GATK) [default: 1]
+  --coverage                   [integer] If coverage is specified and rate is not specified, coverage is used to calculate a down-sampling rate that results in 
+                                         the specified coverage. For example if coverage 70, then FASTQ files are down-sampled such that, when aligned to the 
+                                         reference, the result is approximately 70x coverage [default: 70] 
+  --rate                       [number]  If rate is specified, then coverage is ignored. rate specifies the rate for down-sampling FASTQ files. A rate of 1.0 
+                                         indicates that 100% of reads in the FASTQ files are retained, which effectively "skips" down-sampling 
+  --gvcfs_filter               [string]  Filter criteria for variants (GATK) [default: QD < 2.0 || FS > 60.0 || MQ < 40.0 || DP < 10]
+  --vcftools_filter            [string]  Filter criteria for VCFTOOLS [default: --min_GQ "50" --keep_GQ_0_refs --min_percent_alt_in_AD "0.8" --min_total_DP 
+                                         "10" --keep_all_ref] 
+  --max_amb_samples            [integer] Max number of samples with ambiguous calls for inclusion (GATK) [default: 10000000]
+  --max_perc_amb_samples       [integer] Max percent of samples with ambiguous calls for inclusion (GATK) [default: 10]
+  --mask                       [boolean] Perform masking of reference genome before analysis [default: true]
+
+Generic options
+  --help                       [boolean] Display help text.
+  --tmpdir                     [string]  temporary directory for shell and java processes [default: /tmp]
 ```
