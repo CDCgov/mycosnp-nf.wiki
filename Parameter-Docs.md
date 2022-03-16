@@ -23,6 +23,16 @@ Input/output options
 
 Reference genome options
   --fasta                      [string]  Path to FASTA formatted reference genome file.
+  --ref_dir                    [string]  Path to reference genome masked files/picard dict/samtools fai/bwa index from previous run. If you use this command, it 
+                                         invalidates `--fasta --ref_masked_fasta --ref_fai --ref_bwa --ref_dict` 
+  --ref_masked_fasta           [string]  Path to reference genome masked fasta file. If you use this command, must provide all `--ref_masked_fasta --ref_fai 
+                                         --ref_bwa --ref_dict` 
+  --ref_fai                    [string]  Path to reference genome samtools fai file. If you use this command, must provide all `--ref_masked_fasta --ref_fai 
+                                         --ref_bwa --ref_dict` 
+  --ref_dict                   [string]  Path to reference genome picard tools dict file. If you use this command, must provide all `--ref_masked_fasta 
+                                         --ref_fai --ref_bwa --ref_dict` 
+  --ref_bwa                    [string]  Path to reference genome bwatools bwa directory. If you use this command, must provide all `--ref_masked_fasta 
+                                         --ref_fai --ref_bwa --ref_dict` 
 
 MycoSNP Run/Save/Skip Options
   --save_reference             [boolean] Saves the reference genome/index files to the results folder [default: true]
