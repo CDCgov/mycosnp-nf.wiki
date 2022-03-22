@@ -12,12 +12,11 @@ Typical pipeline command:
   nextflow run CDCgov/mycosnp-nf -profile singularity,test
 ```
 
-
-
-
 ```bash
 Input/output options
   --input                      [string]  Path to comma-separated file containing information about the samples in the experiment.
+  --add_sra_file               [string]  Path to comma-separated file containing SRA ids to download from NCBI. Format: Name,SRAID
+  --NCBIapiKey                 [string]  NCBI API Key for accessing NCBI ESearch
   --outdir                     [string]  Path to the output directory where the results will be saved. [default: ./results]
   --publish_dir_mode           [string]  Method used to save pipeline results to output directory. [default: copy]
 
@@ -45,6 +44,7 @@ MycoSNP Run/Save/Skip Options
   --skip_samples               [string]  a comma separated list of IDs to skip for variant calling and analysis
   --skip_samples_file          [string]  a file with new-line separated list of IDs to skip for variant calling and analysis
   --skip_vcf                   [boolean] Skip variant calling and analysis (run reference prep and mapping)
+  --skip_phylogeny             [boolean] Skip phylogenetic tree creation
 
 MycoSNP Run Params
   --sample_ploidy              [integer] Ploidy of sample (GATK) [default: 1]
