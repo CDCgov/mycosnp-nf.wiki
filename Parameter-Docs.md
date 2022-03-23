@@ -5,18 +5,15 @@
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  nf-core/mycosnp v1.0dev
+  CDCgov/mycosnp-nf v1.0dev
 ------------------------------------------------------
 Typical pipeline command:
 
   nextflow run CDCgov/mycosnp-nf -profile singularity,test
-```
 
-```bash
 Input/output options
   --input                      [string]  Path to comma-separated file containing information about the samples in the experiment.
   --add_sra_file               [string]  Path to comma-separated file containing SRA ids to download from NCBI. Format: Name,SRAID
-  --NCBIapiKey                 [string]  NCBI API Key for accessing NCBI ESearch
   --outdir                     [string]  Path to the output directory where the results will be saved. [default: ./results]
   --publish_dir_mode           [string]  Method used to save pipeline results to output directory. [default: copy]
 
