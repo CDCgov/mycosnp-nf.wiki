@@ -14,6 +14,9 @@ Typical pipeline command:
 Input/output options
   --input                      [string]  Path to comma-separated file containing information about the samples in the experiment.
   --add_sra_file               [string]  Path to comma-separated file containing SRA ids to download from NCBI. Format: Name,SRAID
+  --add_vcf_file               [string]  Path to text file containing a list of file paths to vcf files generated from previous runs of this workflow to include 
+                                         in this analysis. They must use the same exact reference. *.tbi file must be in same location. Text file with list in 
+                                         Format: /path/to/vcf/file.gz 
   --outdir                     [string]  Path to the output directory where the results will be saved. [default: ./results]
   --publish_dir_mode           [string]  Method used to save pipeline results to output directory. [default: copy]
 
