@@ -43,7 +43,7 @@ MycoSNP Run/Save/Skip Options
   --save_debug                 [boolean] Save intermediate files for debugging
   --skip_samples               [string]  a comma separated list of IDs to skip for variant calling and analysis
   --skip_samples_file          [string]  a file with new-line separated list of IDs to skip for variant calling and analysis
-  --skip_vcf                   [boolean] Skip variant calling and analysis (run reference prep and mapping)
+  --skip_combined_analysis     [boolean] Skip combined variant analysis (run reference prep and mapping)
   --skip_phylogeny             [boolean] Skip phylogenetic tree creation
 
 MycoSNP Run Params
