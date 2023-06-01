@@ -5,7 +5,7 @@
   |\ | |__  __ /  ` /  \ |__) |__         }  {
   | \| |       \__, \__/ |  \ |___     \`-._,-`-,
                                         `._,._,'
-  CDCgov/mycosnp-nf v1.2
+  CDCgov/mycosnp-nf v1.5
 ------------------------------------------------------
 Typical pipeline command:
 
@@ -40,6 +40,7 @@ MycoSNP Run/Save/Skip Options
   --fasttree                   [boolean] Build a tree using the FastTree approximate ML algorithm [default: true]
   --iqtree                     [boolean] Build a tree using the IQ-TREE ML algorithm
   --raxmlng                    [boolean] Build a tree using the RAxML-NG ML algorithm
+  --snpeff                     [boolean] Run SnpEff on the final VCF file [default: false]
   --save_debug                 [boolean] Save intermediate files for debugging
   --skip_samples               [string]  a comma separated list of IDs to skip for variant calling and analysis
   --skip_samples_file          [string]  a file with new-line separated list of IDs to skip for variant calling and analysis
@@ -48,18 +49,15 @@ MycoSNP Run/Save/Skip Options
 
 MycoSNP Run Params
   --sample_ploidy              [integer] Ploidy of sample (GATK) [default: 1]
-  --coverage                   [integer] If coverage is specified and rate is not specified, coverage is used to calculate a down-sampling rate that results in 
-                                         the specified coverage. For example if coverage 70, then FASTQ files are down-sampled such that, when aligned to the 
-                                         reference, the result is approximately 70x coverage [default: 70] 
-  --rate                       [number]  If rate is specified, then coverage is ignored. rate specifies the rate for down-sampling FASTQ files. A rate of 1.0 
-                                         indicates that 100% of reads in the FASTQ files are retained, which effectively "skips" down-sampling 
+  --coverage                   [integer] this value is used to calculate a down-sampling rate that results in the specified coverage. For example, if coverage is 70, then FASTQ files are down-sampled such that when aligned to the reference, the result is approximately 70X coverage [default: 0] 
+                                           
   --gvcfs_filter               [string]  Filter criteria for variants (GATK) [default: QD < 2.0 || FS > 60.0 || MQ < 40.0 || DP < 10]
   --gatkgenotypes_filter       [string]  Filter criteria for script filterGatkGenotypes [default: --min_GQ "50" --keep_GQ_0_refs --min_percent_alt_in_AD 
                                          "0.8" --min_total_DP "10" --keep_all_ref] 
   --max_amb_samples            [integer] Max number of samples with ambiguous calls for inclusion (GATK) [default: 10000000]
   --max_perc_amb_samples       [integer] Max percent of samples with ambiguous calls for inclusion (GATK) [default: 10]
   --min_depth                  [integer] Min depth for a base to be called as the consensus sequence, otherwise it will be called as an N. Set to 0 to 
-                                         disable. [default: 50] 
+                                         disable. [default: 10] 
   --mask                       [boolean] Perform masking of reference genome before analysis [default: true]
 
 Generic options
