@@ -50,8 +50,8 @@ MycoSNP Run/Save/Skip Options
 MycoSNP Run Params
   --sample_ploidy              [integer] Ploidy of sample (GATK) [default: 1]
   --coverage                   [integer] this value is used to calculate a down-sampling rate that results in the specified coverage. 
-For example, if coverage is 70, then FASTQ files are down-sampled such that when aligned to the reference, the result is approximately 
-70X coverage [default: 0] 
+                                         For example, if coverage is set to 70, then FASTQ files are down-sampled to obtain 70X coverage 
+                                         [default: 0] 
                                            
   --gvcfs_filter               [string]  Filter criteria for variants (GATK) [default: QD < 2.0 || FS > 60.0 || MQ < 40.0 || DP < 10]
   --gatkgenotypes_filter       [string]  Filter criteria for script filterGatkGenotypes [default: --min_GQ "50" --keep_GQ_0_refs --min_percent_alt_in_AD 
