@@ -2,6 +2,8 @@
 
 # _Candida auris_ clade typing validation
 ## Dataset
+[c_auris_dataset_may2025.csv](https://github.com/user-attachments/files/20213457/c_auris_dataset_may2025.csv)
+
 ### Summary and comparison to dataset from [Chow 2020](https://doi.org/10.1128/mbio.03364-19)
 <img src="https://github.com/user-attachments/assets/b123ecbf-0946-4786-8bc9-1dc8fc5925bb" width="400">
 
@@ -17,8 +19,8 @@
 
 
 # Taxonomic classification of other common fungal pathogens
-
-
+## Dataset
+[other_fungal_pathogens_dataset_may2025.csv](https://github.com/user-attachments/files/20213462/other_fungal_pathogens_dataset_may2025.csv)
 
 
 
