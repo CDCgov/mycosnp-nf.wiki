@@ -17,6 +17,6 @@
 <img src="https://github.com/user-attachments/assets/9abcfa7a-f148-475f-b130-813f9b19bcf1" width="675">
 
 
-# Taxonomic classification of other common fungal pathogens
+# Taxonomic classification of other common clinical and environmental fungi
 ## Dataset
-[other_fungal_pathogens_dataset_may2025.csv](https://github.com/user-attachments/files/20373390/other_fungal_pathogens_dataset_may2025.csv)
+[other_common_fungi_dataset_may2025.csv](https://github.com/user-attachments/files/20373492/other_common_fungi_dataset_may2025.csv)
