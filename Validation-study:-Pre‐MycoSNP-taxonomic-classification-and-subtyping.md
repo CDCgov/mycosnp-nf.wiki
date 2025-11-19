@@ -27,10 +27,13 @@ Other common fungi: [other_common_fungi_dataset_may2025.csv](https://github.com/
 
 # Workflow/tool versions used in validation study
 - [CDCgov/mycosnp-nf](https://github.com/CDCgov/mycosnp-nf): v1.6.2
-- Shovill container: `quay.io/staphb/shovill:1.1.0-2022Dec`
-  - MEGAHIT: v1.1.3
-  - SPAdes: v3.15.5
-  - SKESA: v2.3.0
+- [Shovill](https://github.com/tseemann/shovill) container: `quay.io/staphb/shovill:1.1.0-2022Dec`
+  - [MEGAHIT](https://github.com/voutcn/megahit): v1.1.3
+  - [SPAdes](https://github.com/ablab/spades): v3.15.5
+  - [SKESA](https://github.com/ncbi/SKESA): v2.3.0
+- [GAMBIT](https://github.com/jlumpe/gambit) v1.1.0
+- [sourmash](https://github.com/sourmash-bio/sourmash): v4.8.14
+- [Mash](https://github.com/marbl/Mash): v2.3
 
 # _Candida auris_ clade typing validation
 ## Dataset summary and comparison to dataset from [Chow 2020](https://doi.org/10.1128/mbio.03364-19)
