@@ -1,3 +1,23 @@
+# Table of Contents
+- [Datasets](#datasets)
+- [Pre-MycoSNP workflow diagram](#pre-mycosnp-workflow-diagram)
+- [Workflow/tool versions used in validation study](#workflowtool-versions-used-in-validation-study)
+- [_Candida auris_ clade typing validation](#candida-auris-clade-typing-validation)
+  - [Dataset summary and comparison to dataset from Chow 2020](#dataset-summary-and-comparison-to-dataset-from-chow-2020)
+    - [Breakdown by clade](#breakdown-by-clade)
+  - [_C. auris_ clade typing accuracy, by assembler and genome comparison tool](#c-auris-clade-typing-accuracy-by-assembler-and-genome-comparison-tool)
+    - [Assembly stats](#assembly-stats)
+  - [Average nucleotide identity (ANI) for correct clade predictions, by assembler and genome comparison tool](#average-nucleotide-identity-ani-for-correct-clade-predictions-by-assembler-and-genome-comparison-tool)
+  - [Determining ANI threshold for clade separation with ROC analysis](#determining-ani-threshold-for-clade-separation-with-roc-analysis)
+    - [Results: SKESA + sourmash (k=31)](#results-skesa--sourmash-k31)
+  - [Summary](#summary)
+- [Taxonomic classification of other common fungi](#taxonomic-classification-of-other-common-fungi)
+  - [Classification accuracy, by assembly tool](#classification-accuracy-by-assembly-tool)
+    - [Assembly stats](#assembly-stats-1)
+    - [Characterization of SKESA results](#characterization-of-skesa-results)
+  - [Summary](#summary-1)
+
+
 # Datasets
 _Candida auris_ clade typing validation: [c_auris_dataset_may2025.csv](https://github.com/user-attachments/files/20214425/c_auris_dataset_may2025.csv)  
 Other common fungi: [other_common_fungi_dataset_may2025.csv](https://github.com/user-attachments/files/20373492/other_common_fungi_dataset_may2025.csv)
@@ -53,7 +73,7 @@ Youden's index = TPR - FPR
 
 # Taxonomic classification of other common fungi
 ## Classification accuracy, by assembly tool
-<img width="1100" alt="Other fungi tables" src="https://github.com/user-attachments/assets/567360fd-10c8-4c82-9c90-28866c8a5f72" />
+<img width="1200" alt="Other fungi tables" src="https://github.com/user-attachments/assets/567360fd-10c8-4c82-9c90-28866c8a5f72" />
 
 ### Assembly stats
 <img width="550" alt="Other fungi assembly stats" src="https://github.com/user-attachments/assets/0806d0db-0236-4781-9644-945f6e4a9833" />
