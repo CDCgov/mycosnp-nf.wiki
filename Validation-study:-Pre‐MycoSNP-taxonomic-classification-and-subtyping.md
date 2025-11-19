@@ -58,8 +58,8 @@ Youden's index = TPR - FPR
 ### Assembly stats
 <img width="550" alt="Other fungi assembly stats" src="https://github.com/user-attachments/assets/0806d0db-0236-4781-9644-945f6e4a9833" />
 
-### Characterization of inaccurate IDs (SKESA)
-<img width="900" alt="Other fungi - characterization of inaccurate IDs" src="https://github.com/user-attachments/assets/94067901-a5e6-4560-ab64-4c62231b3bdc" />
+### Characterization of SKESA results
+<img width="900" alt="Other fungi - characterization of SKESA results" src="https://github.com/user-attachments/assets/94067901-a5e6-4560-ab64-4c62231b3bdc" />
 
 ## Summary
 - SKESA and MEGAHIT assemblies performed better than SPAdes assemblies for taxonomic classification of other common fungi.
