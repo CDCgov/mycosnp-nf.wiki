@@ -73,7 +73,7 @@ Youden's index = TPR - FPR
 
 # Taxonomic classification of other common fungi
 ## Classification accuracy, by assembly tool
-<img width="1100" alt="Other fungi tables" src="https://github.com/user-attachments/assets/567360fd-10c8-4c82-9c90-28866c8a5f72" />
+<img alt="Other fungi tables" src="https://github.com/user-attachments/assets/567360fd-10c8-4c82-9c90-28866c8a5f72" />
 
 ### Assembly stats
 <img width="550" alt="Other fungi assembly stats" src="https://github.com/user-attachments/assets/0806d0db-0236-4781-9644-945f6e4a9833" />
